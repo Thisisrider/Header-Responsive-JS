@@ -1,0 +1,37 @@
+@media(max-width: 992px) {
+    .menu_section {
+        /* display: none; */
+        flex-direction: column;
+        position: absolute;
+        top: 0;
+        right: -100%;
+        margin: 80px 0px;
+        background-color: rgba(0, 0, 0, 0.456);
+        padding: 0px 0px 0px 80px;
+        min-width: 40%;
+        height: 100%;
+        gap: 6px;
+        align-items: start;
+    }
+    body{
+        overflow: hidden;
+    }
+
+    .open {
+        right: 0px !important;
+    }
+
+    .menu-items {
+        border-bottom: 2px solid transparent;
+    }
+
+    .menu-items:hover {
+        box-shadow: none;
+        border-bottom: 2px solid rgba(130, 162, 222, 0.6);
+    }
+
+    #menu-bar-btn{
+        display: block;
+    transition: 300ms 500ms;
+    }
+}
