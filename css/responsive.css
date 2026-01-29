@@ -7,7 +7,7 @@
         right: -100%;
         margin: 80px 0px;
         background-color: rgba(0, 0, 0, 0.456);
-        padding: 0px 0px 0px 80px;
+        padding: 0px 0px 0px 30px;
         min-width: 40%;
         height: 100%;
         gap: 6px;
@@ -30,6 +30,20 @@
     #menu-bar-btn{
         display: block;
     transition: 300ms 500ms;
+    }
+}
+
+@media(max-width: 768px) {
+    .menu_section{
+        padding: 0px 20px 0px 30px;
+    }
+    .user-responsive{
+        display: flex !important;
+        margin-top: 10px;
+    }
+
+    .user-content{
+        display: none;
     }
 }
 

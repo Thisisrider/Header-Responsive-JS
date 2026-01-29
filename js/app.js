@@ -1,8 +1,8 @@
 let menuToggle = document.querySelector("#menu-bar-btn");
 let menu = document.querySelector(".menu_section");
 let menuBars = document.querySelector(".menu-bars")
-console.log(menu)
-console.log(menuBars.innerHTML)
+// console.log(menu)
+// console.log(menuBars.innerHTML)
 
 menuToggle.addEventListener(
     "click",

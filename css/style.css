@@ -33,10 +33,16 @@ header {
 .menu_section {
     display: flex;
     gap: 20px;
-    font-size: 22px;
+    font-size: clamp(18px, 2vw, 22px);
     align-items: center;
     /* margin-top: 30px; */
     transition: 500ms right ease-in-out;
+}
+
+.user-responsive{
+    align-items: center;
+    gap: 16px;
+    display: none;
 }
 
 .logo {
@@ -75,7 +81,12 @@ header {
     display: flex;
     align-items: center;
     gap: 16px;
+}
 
+.user-content{
+    display: flex;
+    align-items: center;
+    gap: 16px;
 }
 
 .user-icons {
